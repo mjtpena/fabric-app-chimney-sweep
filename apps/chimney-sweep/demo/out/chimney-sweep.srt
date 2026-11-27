@@ -1,0 +1,83 @@
+1
+00:00:03,208 --> 00:00:08,398
+Winter rooftops tell you which hearth is burning hot before the bill arrives.
+
+2
+00:00:08,848 --> 00:00:14,868
+Chimney Sweep watches fourteen cloud and Fabric cost centres with weekday-aware baselines.
+
+3
+00:00:15,318 --> 00:00:18,453
+Each chimney width scales with monthly budget, and
+
+4
+00:00:18,453 --> 00:00:21,588
+the rising plume shows twenty-eight days of spend.
+
+5
+00:00:22,038 --> 00:00:25,665
+Pale mist stays inside the expected band; soot-dark
+
+6
+00:00:25,665 --> 00:00:29,078
+puffs mark spikes, level shifts, and slow creep.
+
+7
+00:00:30,014 --> 00:00:32,966
+Switching to the Projection lens highlights centres on
+
+8
+00:00:32,966 --> 00:00:35,044
+pace to cross budget before month end.
+
+9
+00:00:35,494 --> 00:00:41,664
+The Today panel ranks open alerts, budget crossings, and active CUSUM alarms.
+
+10
+00:00:42,114 --> 00:00:46,674
+Selecting an item focuses its chimney and reveals the exact crossing date.
+
+11
+00:00:47,124 --> 00:00:52,024
+Flipping to the Engineer view shows the same skyline without owner dismissal controls.
+
+12
+00:00:52,831 --> 00:00:56,281
+In the Soot book, every spike, level shift, and creep
+
+13
+00:00:56,281 --> 00:00:59,471
+alert is queued with its score and expected band.
+
+14
+00:00:59,921 --> 00:01:05,301
+The planned Warehouse V2 migration already arrived explained because it matched an annotation.
+
+15
+00:01:05,751 --> 00:01:09,464
+In Sweep, engineers annotate upcoming migrations so
+
+16
+00:01:09,464 --> 00:01:12,741
+planned changes never re-fire the same alert.
+
+17
+00:01:13,544 --> 00:01:17,704
+Draught gauge replays sixty days of history against any threshold.
+
+18
+00:01:18,154 --> 00:01:23,077
+Turning on the holiday freeze tightens the spike rule
+
+19
+00:01:23,077 --> 00:01:26,514
+from 3.5 to 3.0 while teams are away.
+
+20
+00:01:26,964 --> 00:01:29,506
+Every rule is transparent and scores cost
+
+21
+00:01:29,506 --> 00:01:31,924
+centres, never the people who own them.
